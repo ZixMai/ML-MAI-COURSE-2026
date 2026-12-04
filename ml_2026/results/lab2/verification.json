@@ -1,0 +1,27 @@
+{
+  "notebook_cells": 71,
+  "code_cells_executed": 33,
+  "notebook_errors": 0,
+  "convergence_warnings": 0,
+  "informational_stderr": [
+    "Matplotlib is building the font cache; this may take a moment.\n"
+  ],
+  "all_code_cells_have_explanatory_markdown": true,
+  "clean_kernel": true,
+  "execution_status": "completed",
+  "code_sha256_matches": true,
+  "data_manifest_sha256_matches": true,
+  "regression_dataset": "UCI 235 Individual Household Electric Power Consumption",
+  "regression_target_units": "kW",
+  "test_metric_rows": 10,
+  "recomputed_metrics": 44,
+  "max_metric_difference": 1.8951853975046618e-16,
+  "cv_rows": {
+    "classification": 25,
+    "regression": 25
+  },
+  "figures_visually_reviewed": 10,
+  "temporal_boundaries_verified": true,
+  "forecast_baselines_verified": 3,
+  "backend": "CPU explicitly selected"
+}

@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "metrics_recomputed": 35,
+  "code_cells": 34,
+  "clean_kernel": true,
+  "code_hash_matches": true,
+  "started_at": "2026-12-04T10:41:11.777313+00:00",
+  "finished_at": "2026-12-04T10:42:44.602724+00:00",
+  "run_seconds": 92.825411,
+  "max_metric_difference_after_csv": 1.0201238742624241e-09,
+  "float32_csv_metric_tolerance": 1e-07,
+  "probability_bounds_checked": true,
+  "boundary_ties_checked": {
+    "objects_with_probability_difference_above_1e-5": 5,
+    "all_boundary_neighbors_tied": true,
+    "k": 9,
+    "test_row_ids": [
+      2590,
+      7346,
+      7925,
+      8368,
+      12419
+    ],
+    "distance_9": [
+      0.5186507936507936,
+      0.28282828282828276,
+      0.35782828282828283,
+      0.6873015873015872,
+      0.7328823953823956
+    ],
+    "distance_10": [
+      0.5186507936507936,
+      0.28282828282828276,
+      0.35782828282828283,
+      0.6873015873015872,
+      0.7328823953823956
+    ]
+  },
+  "gpu_compute": "mps:0",
+  "fallback": "0",
+  "knn_tests_passed": 9
+}

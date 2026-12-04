@@ -1,0 +1,14 @@
+{
+  "classification": {
+    "hypothesis": "Физический размер + полиномы 2",
+    "params": {
+      "model__C": 1
+    }
+  },
+  "regression": {
+    "hypothesis": "Отбор 12 + полиномы 2",
+    "params": {
+      "model__alpha": 1
+    }
+  }
+}

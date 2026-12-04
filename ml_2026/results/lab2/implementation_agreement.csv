@@ -1,0 +1,3 @@
+variant,class_agreement,max_probability_difference,max_regression_difference
+базовый,1.0,3.3306690738754696e-16,0.0
+улучшенный,1.0,2.003184221666121e-06,6.750155989720952e-14

@@ -1,0 +1,35 @@
+{
+  "lab": 4,
+  "algorithm": "Random forest",
+  "python": "3.14.0 (main, Oct 10 2025, 12:54:13) [Clang 20.1.4 ]",
+  "executable": "/Users/zix-apple/PycharmProjects/ML-ENV-TRY/.venv/bin/python3",
+  "platform": "macOS-15.8.3-arm64-arm-64bit-Mach-O",
+  "backend": "CPU",
+  "mps_fallback": "0",
+  "search_workers": 2,
+  "model_workers": 1,
+  "versions": {
+    "numpy": "2.3.3",
+    "pandas": "2.3.3",
+    "scipy": "1.16.2",
+    "scikit-learn": "1.7.2"
+  },
+  "seed": 643009859,
+  "source_sha256": {
+    "acoustic": "26538d43b3de2ecb8d09548a19f203a7053ef293bbe1fdb888323dd7aa9de4e3",
+    "household": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff"
+  },
+  "split_sha256": {
+    "acoustic": "32a2aaaa2240c0030230d3f0d88bd36a6240cd7d5e4173e1231bd4e6f9e03457",
+    "household": "128ed88d6b00695f361432e6c4df1cf4ad53b58901c94248b40e31089f31ce1f"
+  },
+  "tests_passed": 16,
+  "test_used_for_hyperparameter_search": false,
+  "regression_dataset": "Individual Household Electric Power Consumption (UCI 235)",
+  "regression_target": "target_power_kw",
+  "regression_units": "kW",
+  "regression_protocol": "one-hour-ahead sequential forecast; observed past test hours allowed; model fixed after train",
+  "train_rows_regression": 25947,
+  "test_rows_regression": 7183,
+  "cv_folds_regression": 5
+}

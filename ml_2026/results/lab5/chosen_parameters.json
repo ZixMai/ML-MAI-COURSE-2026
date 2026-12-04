@@ -1,0 +1,39 @@
+{
+  "classification": {
+    "CatBoost": {
+      "hypothesis": "SIZE как категория",
+      "params": {
+        "model__depth": 2,
+        "model__iterations": 100,
+        "model__learning_rate": 0.2
+      }
+    },
+    "sklearn": {
+      "hypothesis": "SIZE как категория",
+      "params": {
+        "model__learning_rate": 0.2,
+        "model__max_depth": 2,
+        "model__n_estimators": 100
+      }
+    }
+  },
+  "regression": {
+    "CatBoost": {
+      "hypothesis": "Все 24 признака",
+      "params": {
+        "model__depth": 2,
+        "model__iterations": 100,
+        "model__learning_rate": 0.2
+      }
+    },
+    "sklearn": {
+      "hypothesis": "Все 24 признака",
+      "params": {
+        "model__learning_rate": 0.1,
+        "model__max_depth": 3,
+        "model__n_estimators": 100
+      }
+    }
+  },
+  "own_transfer_from": "sklearn"
+}

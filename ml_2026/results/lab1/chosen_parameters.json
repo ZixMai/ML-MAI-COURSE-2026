@@ -1,0 +1,18 @@
+{
+  "classification": {
+    "hypothesis": "Физический размер + RobustScaler",
+    "params": {
+      "model__n_neighbors": 9,
+      "model__p": 1,
+      "model__weights": "distance"
+    }
+  },
+  "regression": {
+    "hypothesis": "Все признаки",
+    "params": {
+      "model__n_neighbors": 31,
+      "model__p": 1,
+      "model__weights": "distance"
+    }
+  }
+}

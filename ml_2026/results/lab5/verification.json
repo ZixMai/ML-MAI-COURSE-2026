@@ -1,0 +1,34 @@
+{
+  "notebook_code_cells": 35,
+  "notebook_cells_executed_without_errors": true,
+  "clean_kernel_run": true,
+  "executed_code_hash_matches": true,
+  "explanation_before_every_code_cell": true,
+  "unit_tests_passed": 7,
+  "prediction_rows_match_fixed_test": true,
+  "all_metrics_recomputed_from_predictions": true,
+  "forecast_baselines_independently_recomputed": true,
+  "training_losses_non_increasing": true,
+  "classification_cv_folds": 5,
+  "regression_cv_folds": 5,
+  "regression_temporal_cv_and_test_order_verified": true,
+  "regression_cv_gap_rows": 1,
+  "regression_dataset": "Individual Household Electric Power Consumption",
+  "explicit_cpu_without_gpu_fallback": true,
+  "implementation_sha256": {
+    "boosting.py": "1065096c0227e05ed65b9dda8a1520b16d0506563d0feed1ee9e94a67956ca4b",
+    "trees.py": "0eef78a75e23cbc9e212e4b5a7c005eae5bd739210a63703170d11a889d7db1b",
+    "data.py": "c026e151d3580f4f15c039ca0dd7cbaa3dbc1cfcf1ca305e35267dcbdc46a49a",
+    "preprocessing.py": "f4a1d10097d409048708ff3fb4186d1ed3fa36b3cd0513c9a640d10f19575dab"
+  },
+  "checked_at": "2026-12-04T11:28:06.909918+00:00",
+  "notebook_code_sha256": "9b5de1d3ebe41c49ac9e554d5c21dee772bd381f180f574ddbffeb8797c504a7",
+  "models_per_task": 7,
+  "search_configurations": {
+    "classification": 24,
+    "regression": 36
+  },
+  "both_libraries_selected_by_cv_optimum": true,
+  "selected_cv_scores_reproduced": true,
+  "own_improvements_from": "sklearn"
+}

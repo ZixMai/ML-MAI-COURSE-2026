@@ -1,0 +1,36 @@
+{
+  "seed": 643009859,
+  "baseline": {
+    "random_state": 643009859
+  },
+  "selection": "maximum mean CV accuracy / minimum mean CV RMSE; stable first candidate for ties",
+  "parameter_grid": {
+    "model__max_depth": [
+      4,
+      8,
+      12,
+      null
+    ],
+    "model__min_samples_leaf": [
+      1,
+      5,
+      15
+    ]
+  },
+  "classification": {
+    "preparation": "SIZE как категория",
+    "parameters": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 1
+    },
+    "cv_accuracy": 0.9593100299986956
+  },
+  "regression": {
+    "preparation": "Без показаний счётчиков",
+    "parameters": {
+      "model__max_depth": 8,
+      "model__min_samples_leaf": 15
+    },
+    "cv_rmse": 0.5900426669856149
+  }
+}

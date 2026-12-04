@@ -1,0 +1,13 @@
+{
+  "executed_code_cells": 30,
+  "code_cells_have_markdown": true,
+  "clean_kernel_completed": true,
+  "code_and_data_manifest_hashes_match": true,
+  "saved_predictions_reproduce_metrics": true,
+  "forecast_baselines_reproduced": true,
+  "saved_split_row_ids_match": true,
+  "cv_fold_count_valid": true,
+  "tests_passed": 9,
+  "figure_count": 11,
+  "regression_dataset": "Individual Household Electric Power Consumption (UCI 235)"
+}

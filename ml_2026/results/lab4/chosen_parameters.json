@@ -1,0 +1,51 @@
+{
+  "seed": 643009859,
+  "baseline": {
+    "n_estimators": 40,
+    "max_depth": 8,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt",
+    "bootstrap": true,
+    "random_state": 643009859,
+    "n_jobs": 1
+  },
+  "selection": "maximum mean CV accuracy / minimum mean CV RMSE; stable first candidate for ties",
+  "parameter_grid": {
+    "model__n_estimators": [
+      40,
+      80
+    ],
+    "model__max_depth": [
+      8,
+      12
+    ],
+    "model__min_samples_leaf": [
+      2,
+      5
+    ],
+    "model__max_features": [
+      "sqrt",
+      0.5
+    ]
+  },
+  "classification": {
+    "preparation": "SIZE как категория",
+    "parameters": {
+      "model__max_depth": 12,
+      "model__max_features": 0.5,
+      "model__min_samples_leaf": 2,
+      "model__n_estimators": 80
+    },
+    "cv_accuracy": 0.9673327246641451
+  },
+  "regression": {
+    "preparation": "Все признаки + медианы",
+    "parameters": {
+      "model__max_depth": 12,
+      "model__max_features": 0.5,
+      "model__min_samples_leaf": 5,
+      "model__n_estimators": 80
+    },
+    "cv_rmse": 0.5348034069761936
+  }
+}

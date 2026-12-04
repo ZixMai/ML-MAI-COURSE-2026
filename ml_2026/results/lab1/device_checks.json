@@ -1,0 +1,22 @@
+{
+  "classification: свой: базовый": {
+    "distances": "mps:0",
+    "neighbors": "mps:0",
+    "aggregation": "mps:0"
+  },
+  "classification: свой: улучшенный": {
+    "distances": "mps:0",
+    "neighbors": "mps:0",
+    "aggregation": "mps:0"
+  },
+  "regression: свой: базовый": {
+    "distances": "mps:0",
+    "neighbors": "mps:0",
+    "aggregation": "mps:0"
+  },
+  "regression: свой: улучшенный": {
+    "distances": "mps:0",
+    "neighbors": "mps:0",
+    "aggregation": "mps:0"
+  }
+}

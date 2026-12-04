@@ -1,0 +1,41 @@
+{
+  "python": "3.14.0",
+  "platform": "macOS-15.8.3-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "numpy": "2.3.3",
+    "pandas": "2.3.3",
+    "scipy": "1.16.2",
+    "scikit-learn": "1.7.2",
+    "catboost": "1.2.10"
+  },
+  "library_backend": "CPU",
+  "own_backend": "CPU",
+  "catboost_task_type": "CPU",
+  "library_estimators": [
+    "sklearn.ensemble.GradientBoostingClassifier",
+    "sklearn.ensemble.GradientBoostingRegressor",
+    "catboost.CatBoostClassifier",
+    "catboost.CatBoostRegressor"
+  ],
+  "sklearn_internal_early_stopping": false,
+  "own_improvements_from": "sklearn",
+  "search_configurations": {
+    "classification": 24,
+    "regression": 36
+  },
+  "gpu_used": false,
+  "automatic_cpu_fallback": false,
+  "source_sha256": {
+    "acoustic": "26538d43b3de2ecb8d09548a19f203a7053ef293bbe1fdb888323dd7aa9de4e3",
+    "household": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff"
+  },
+  "split_sha256": {
+    "acoustic": "32a2aaaa2240c0030230d3f0d88bd36a6240cd7d5e4173e1231bd4e6f9e03457",
+    "household": "128ed88d6b00695f361432e6c4df1cf4ad53b58901c94248b40e31089f31ce1f"
+  },
+  "test_used_for_hyperparameter_search": false,
+  "regression_dataset": "Individual Household Electric Power Consumption",
+  "forecast_horizon_hours": 1,
+  "regression_cv": "5 expanding time folds, gap=1",
+  "regression_test_start": "2010-01-01"
+}

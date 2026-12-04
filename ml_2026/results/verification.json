@@ -1,0 +1,85 @@
+{
+  "checked_at": "2026-12-04T11:27:46.095198+00:00",
+  "data_manifest_sha256": "17b110c0c56b86e6bf9bc5cb4098c33c92f7b00ad9d037e60449b81a9db8eea2",
+  "household_train": 25947,
+  "household_test": 7183,
+  "temporal_cv_folds": 5,
+  "notebooks": {
+    "lab1": {
+      "code_cells": 34,
+      "clean_kernel": true,
+      "code_hash_matches": true,
+      "started_at": "2026-12-04T10:41:11.777313+00:00",
+      "finished_at": "2026-12-04T10:42:44.602724+00:00",
+      "run_seconds": 92.825411
+    },
+    "lab2": {
+      "code_cells": 33,
+      "clean_kernel": true,
+      "code_hash_matches": true,
+      "started_at": "2026-12-04T10:24:10.842519+00:00",
+      "finished_at": "2026-12-04T10:24:49.781639+00:00",
+      "run_seconds": 38.93912
+    },
+    "lab3": {
+      "code_cells": 30,
+      "clean_kernel": true,
+      "code_hash_matches": true,
+      "started_at": "2026-12-04T10:24:15.599935+00:00",
+      "finished_at": "2026-12-04T10:25:50.076364+00:00",
+      "run_seconds": 94.476429
+    },
+    "lab4": {
+      "code_cells": 30,
+      "clean_kernel": true,
+      "code_hash_matches": true,
+      "started_at": "2026-12-04T10:26:49.938596+00:00",
+      "finished_at": "2026-12-04T10:36:55.968198+00:00",
+      "run_seconds": 606.029602
+    },
+    "lab5": {
+      "code_cells": 35,
+      "clean_kernel": true,
+      "code_hash_matches": true,
+      "started_at": "2026-12-04T11:16:53.003837+00:00",
+      "finished_at": "2026-12-04T11:26:56.911426+00:00",
+      "run_seconds": 603.907589
+    },
+    "comparison": {
+      "code_cells": 10,
+      "clean_kernel": true,
+      "code_hash_matches": true,
+      "started_at": "2026-12-04T11:27:18.097218+00:00",
+      "finished_at": "2026-12-04T11:27:22.103556+00:00",
+      "run_seconds": 4.006338
+    }
+  },
+  "metric_values_checked": 234,
+  "metric_tolerance_cpu": 1e-10,
+  "metric_tolerance_mps_csv_float32": 1e-07,
+  "mps_without_fallback": true,
+  "main_model_results": 44,
+  "constant_baselines": 10,
+  "forecast_baselines_per_lab": 3,
+  "source_files_sha256": {
+    "__init__.py": "30fb556f2cc296a95168aca797ff7412d189692071e718b4d0cd7569a03108d1",
+    "boosting.py": "1065096c0227e05ed65b9dda8a1520b16d0506563d0feed1ee9e94a67956ca4b",
+    "data.py": "c026e151d3580f4f15c039ca0dd7cbaa3dbc1cfcf1ca305e35267dcbdc46a49a",
+    "evaluation.py": "49d0c2bc489eadfee23f5b2daea115abccf02a533c8ee289fd6a9bdb188925c9",
+    "forest.py": "6b17d01be756beeb518eff7c1e1dfa278ab0e7789eb2eb50dd87a18fe9c9ca33",
+    "knn.py": "2f378e8c6c6f725ef73ba07a4de2ee00b44558840de15e934c830715ba6dc5bb",
+    "linear.py": "a8200d23be19c246d8b3f740df3e6b7c0d8779a3a7393a9852bbc597ee87b629",
+    "preprocessing.py": "f4a1d10097d409048708ff3fb4186d1ed3fa36b3cd0513c9a640d10f19575dab",
+    "run_notebook.py": "0bd6adb15fcce6f75a34bf22685efdb4af58e9bc27f4611543a299e3d30c7b97",
+    "test_boosting.py": "6152c227f2edd8bbdafafe1d9614c9ebcbda11c678f82f501bd67634b1417e43",
+    "test_data.py": "d3818559b97adfb03b814b011b866062f424b6eef949f7b08cf9e1cf128406a5",
+    "test_forest.py": "26a2337dfe99c0e3a0b46927bab354c52728467c48d881d43586f2325b7ab155",
+    "test_knn.py": "6f56cacf45609cc43600698f4c5725aec1cf5810335f31c422ec32b377f51d87",
+    "test_linear.py": "9cd50cdd4b4f7648eb1c4667d57a80a70f7ca17557185a9c87aa1624fd2f6797",
+    "test_trees.py": "1ef41206af5c856cd8bd138c759f1362391cca314d421dd1925a4da80174c32e",
+    "trees.py": "0eef78a75e23cbc9e212e4b5a7c005eae5bd739210a63703170d11a889d7db1b",
+    "verify_results.py": "24c524f8e110995acee9150cf3a5b369816cfe9400b6d632ae1b19c7259cf77f"
+  },
+  "uv_lock_sha256": "ea0ad0027b8e29aa8ccafdd666f4c02f85ba5bd6b7a1c86bc53712c8b06e4f0d",
+  "status": "passed"
+}
